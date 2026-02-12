@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Will You Be My Valentine? ❤️</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-image: url('https://images.unsplash.com/photo-1518199266791-5375a83190b7');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            color: white;
+        }
+
+        .container {
+            background-color: rgba(0, 0, 0, 0.5);
+            padding: 40px;
+            border-radius: 15px;
+        }
+
+        h1 {
+            font-size: 40px;
+        }
+
+        button {
+            padding: 12px 25px;
+            font-size: 18px;
+            margin: 10px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .yes {
+            background-color: #ff4d6d;
+            color: white;
+        }
+
+        .no {
+            background-color: #444;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Will You Be My Valentine? ❤️</h1>
+        <button class="yes" onclick="sayYes()">Yes 💕</button>
+        <button class="no" onclick="sayNo()">No 😜</button>
+    </div>
+
+    <script>
+        function sayYes() {
+            document.body.innerHTML = `
+                <div style="display:flex;justify-content:center;align-items:center;height:100vh;background:#ff4d6d;color:white;font-family:Arial;text-align:center;">
+                    <h1>Yaaay! ❤️<br>See you on our Valentine date 😍</h1>
+                </div>
+            `;
+        }
+
+        function sayNo() {
+            alert("Not a valid response 😜");
+            location.reload();
+        }
+    </script>
+</body>
+</html>
